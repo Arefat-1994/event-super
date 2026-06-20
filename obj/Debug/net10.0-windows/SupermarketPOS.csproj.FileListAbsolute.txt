@@ -1,0 +1,38 @@
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.exe
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.deps.json
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.runtimeconfig.json
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.dll
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.pdb
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\MainWindow.baml
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\MainWindow.g.cs
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\App.g.cs
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS_MarkupCompile.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.g.resources
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.GeneratedMSBuildEditorConfig.editorconfig
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.AssemblyInfoInputs.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.AssemblyInfo.cs
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.csproj.CoreCompileInputs.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.dll
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\refint\SupermarketPOS.dll
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.pdb
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.genruntimeconfig.cache
+F:\Course Materials\Event Driven Programming\Lab\Chapter 3 Labs\SupermarketPOS\obj\Debug\net10.0-windows\ref\SupermarketPOS.dll
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.exe
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.deps.json
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.runtimeconfig.json
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.dll
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\bin\Debug\net10.0-windows\SupermarketPOS.pdb
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS_MarkupCompile.cache
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.g.resources
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.dll
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\refint\SupermarketPOS.dll
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.pdb
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\SupermarketPOS.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\SupermarketPOS\SupermarketPOS\obj\Debug\net10.0-windows\ref\SupermarketPOS.dll

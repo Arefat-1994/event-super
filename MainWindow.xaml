@@ -1,0 +1,164 @@
+﻿<Window x:Class="SupermarketPOS.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="ሚኒ ሱፐርማርኬት POS"
+        Height="620" Width="900"
+        Background="#F3F6FA">
+
+    <Window.Resources>
+
+        <Style TargetType="Label">
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="5,0"/>
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Padding" Value="6"/>
+            <Setter Property="Margin" Value="5,0"/>
+            <Setter Property="BorderBrush" Value="#B0BEC5"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontSize" Value="15"/>
+        </Style>
+
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="gold"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Padding" Value="15"/>
+            <Setter Property="Margin" Value="10,5"/>
+            <Setter Property="Effect">
+				
+                <Setter.Value>
+                    <DropShadowEffect BlurRadius="10" ShadowDepth="2" Color="#33000000" />
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Welcome -->
+            <RowDefinition Height="Auto"/>
+            <!-- Input -->
+            <RowDefinition Height="*"/>
+            <!-- Table -->
+            <RowDefinition Height="Auto"/>
+            <!-- Summary -->
+        </Grid.RowDefinitions>
+
+        <!-- ====================== WELCOME HEADER ====================== -->
+        <Border Grid.Row="0" Style="{StaticResource Card}">
+            <StackPanel HorizontalAlignment="Center">
+
+                <TextBlock Text="እንኳን ወደ ሚኒ ሱፐርማርኬት የሽያጭ መቆጣጠሪያ ስርዓት በደህና መጡ!"
+                           FontSize="24"
+                           FontWeight="Bold"
+                           Foreground="#2E7D32"
+                           TextAlignment="Center"/>
+                <TextBlock Text="ዛሬ ሽያጭዎን በፍጥነት፣ በቀላሉ፣ በትክክል ያቀናብሩ!"
+                           FontSize="16"
+                           Foreground="#37474F"
+                           TextAlignment="Center"
+                           Margin="0,5,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- ====================== TOP INPUT BAR ====================== -->
+        <Border Grid.Row="1" Style="{StaticResource Card}">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+
+                <Label Content="እቃ:"/>
+                <TextBox x:Name="ItemNameInput" Width="180"/>
+
+                <Label Content="ዋጋ:"/>
+                <TextBox x:Name="PriceInput" Width="100"
+                         PreviewTextInput="NumberValidationTextBox"/>
+
+                <Label Content="ብዛት:"/>
+                <TextBox x:Name="QuantityInput" Width="70"
+                         PreviewTextInput="NumberValidationTextBox"/>
+
+                <Button Content="Add Item"
+                        Click="AddItemButton_Click"/>
+            </StackPanel>
+        </Border>
+
+        <!-- ====================== RECEIPT TABLE ====================== -->
+        <Border Grid.Row="2" Style="{StaticResource Card}">
+            <DataGrid x:Name="ReceiptDataGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      FontSize="15"
+                      RowHeight="35"
+                      AlternatingRowBackground="red"
+                      HeadersVisibility="Column"
+                      GridLinesVisibility="None">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="የተገዛ እቃ" Binding="{Binding ItemName}" Width="*"/>
+                    <DataGridTextColumn Header="ዋጋ" Binding="{Binding UnitPrice, StringFormat=C2}" Width="120"/>
+                    <DataGridTextColumn Header="ብዛት" Binding="{Binding Quantity}" Width="80"/>
+                    <DataGridTextColumn Header="ጠቅላላ" Binding="{Binding TotalPrice, StringFormat=C2}" Width="120"/>
+                </DataGrid.Columns>
+
+            </DataGrid>
+        </Border>
+
+        <!-- ====================== SUMMARY + EXTENDED REPORT ====================== -->
+        <Border Grid.Row="3" Style="{StaticResource Card}" HorizontalAlignment="Right">
+
+            <StackPanel Orientation="Vertical" HorizontalAlignment="Right">
+
+                <TextBlock FontSize="22" FontWeight="Bold" Foreground="#D84315">
+                    <Run Text="GRAND TOTAL: "/>
+                    <Run x:Name="GrandTotalDisplay"/>
+                </TextBlock>
+
+                <!-- MAIN PRINT -->
+                <Button Content="Print Receipt"
+                        Background="white"
+                        Margin="0,15,0,0"
+                        Click="GenerateReceipt_Click"/>
+
+                <!-- ADDITIONAL REPORT OPTIONS -->
+                <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+
+                    <Button Content="Save as PDF"
+                            Width="130"
+                            Background="#455A64"
+                            Click="SavePdf_Click"/>
+
+                    <Button Content="Export to Excel"
+                            Width="150"
+                            Background="#2E7D32"/>
+                </StackPanel>
+
+                <Button Content="View Full Daily Report"
+                        Width="200"
+                        Background="#6A1B9A"
+                        Margin="0,10,0,0"/>
+
+            </StackPanel>
+
+        </Border>
+        <Image Source="aa.png" Margin="216,33,511,32" Grid.Row="3" />
+
+    </Grid>
+</Window>
